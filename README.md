@@ -16,3 +16,9 @@ This project uses Machine Learning to classify iris flowers using the Random For
 
 ## 🔹 Project Output
 The model achieved 100% accuracy on test data.    
+## 🔹 Workflow
+1. Import dataset
+2. Data preprocessing
+3. Train-test split
+4. Apply Random Forest algorithm
+5. Model evaluation using accuracy & confusion matrix
